@@ -1,4 +1,14 @@
-## Compilation
+## Basic usage: 
+```bash
+tpy [OPTIONS] COMMAND [ARGS]...
+```
+Commands:
+
+  [gen](#transpilation)  Transpile python code into chose language
+
+  [new](#)  Create template for new language
+
+## Transpilation
 ```bash
 tpy-gen [OPTIONS] FILE
 ```
@@ -7,4 +17,18 @@ or
 
 ```bash
 tpy gen [OPTIONS] FILE
+```
+### Options:
+
+  -t, --templ Names of template file
+
+  -o, --out Output file, default: (stdout)
+
+  -l, --lang Marking the entrance language (py, hy, coco)
+
+  --target Name of directory with config of target language 
+
+### Example
+```bash
+tpy-gen --target=translators/js -t some_macros.tp -o index.js main.py
 ```
