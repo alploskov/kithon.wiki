@@ -1,4 +1,4 @@
-**tpy-lang** is DSL based on yaml and jinja2 used to create syntax translation rules.
+**tpy-lang** is DSL based on yaml and jinja2 used to create syntax translation rules, macros.
 
 ## Core elements
 
@@ -14,21 +14,38 @@ name: "${{name}}"
 ```
 ### List of core elements with their parameters:
 #### name 
- - name
+ - name 
+ - ctx - "store" or "load"
 ---
-#### Int, Str, Bool, Float
+#### Int, Str, Bool
  - val
+---
+#### Float
+ - val
+ - parts - result of math.modf
 ---
 #### bin_op - all binary operations, such as comparison, logical and mathematical operations
  - left
  - right
  - op
+
+binary operations can be overloaded
+
 ---
 #### un_op - unary openrations
  - op
  - el
+
+unary operations can be overloaded
+
 ---
 
+#### callmethod
+---
+#### getattr
+---
+#### callfunc
+---
 ## Macros
 
 ## Attributes
