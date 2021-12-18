@@ -59,13 +59,9 @@ unary operations can be overloaded
 ---
 #### slice
 ---
-#### new_var
----
-#### global
----
-#### nonlocal
----
-#### assignment_by_key
+
+### Blocks
+#### expr
 ---
 #### class
 ---
@@ -79,13 +75,29 @@ unary operations can be overloaded
 ---
 #### new_attr
 ---
+#### new_var
+---
 #### new_key
 ---
-### Blocks
-#### 
+#### global
+---
+#### nonlocal
+---
+#### assignment_by_key
 ---
 ## Macros
+These are special functions created using tpy-lang in the configuration files. The result of their execution is code in the target language.
 
+Syntax:
+
+```yaml
+macros_name:
+  args: []
+  code: "Jinja code"
+  side_effect: "Python code"
+  alt_name: ""
+  ret_type: ""
+```
 ## Attributes
 
 ## Modules
