@@ -13,6 +13,7 @@ for example name in php:
 name: "${{name}}"
 ```
 ### List of core elements with their parameters:
+### Expressions
 #### name 
  - name 
  - ctx - "store" or "load"
@@ -45,6 +46,43 @@ unary operations can be overloaded
 #### getattr
 ---
 #### callfunc
+---
+#### new
+---
+#### List
+---
+#### Tuple
+---
+#### Dict
+---
+#### index
+---
+#### slice
+---
+#### new_var
+---
+#### global
+---
+#### nonlocal
+---
+#### assignment_by_key
+---
+#### class
+---
+#### init
+---
+#### attr
+---
+#### method
+---
+#### set_attr
+---
+#### new_attr
+---
+#### new_key
+---
+### Blocks
+#### 
 ---
 ## Macros
 
