@@ -1,6 +1,6 @@
 **tpy-lang** is DSL based on yaml and jinja2 used to create syntax translation rules, macros.
 
-## Core elements
+### Core elements
 
 To add a syntax translation rule, the following construction is used:
 ```yaml
@@ -14,7 +14,7 @@ name: "${{name}}"
 ```
 [Here you can find a list of root elements and their parameters](https://github.com/alploskov/transPYler/wiki/List-of-core-elements)
 
-## Macros
+### Macros
 These are special functions created using tpy-lang in the configuration files. The result of their execution is code in the target language.
 
 Syntax:
@@ -28,6 +28,6 @@ macros_name:
   type: ""
   ret_type: ""
 ```
-## Attributes
+### Attributes
 
-## Modules
+### Modules
