@@ -1,5 +1,9 @@
 **tpy-lang** is DSL based on yaml and jinja2 used to create syntax translation rules, macros.
 
+All template have this parameters:
+ - node - is object of class [_node](https://github.com/alploskov/transPYler/blob/b26e320d97eb086394f25d0ee98c91f43f339289/transpyler/node.py#L6)
+ - name - name of template or unknown(for macros)
+
 ### Core elements
 
 To add a syntax translation rule, the following construction is used:
