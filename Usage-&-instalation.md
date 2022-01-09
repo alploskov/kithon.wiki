@@ -1,6 +1,11 @@
+## Instalation
+```bash
+pip install kithon
+```
+
 ## Basic usage: 
 ```bash
-tpy [OPTIONS] COMMAND [ARGS]...
+kithon [OPTIONS] COMMAND [ARGS]...
 ```
 Commands:
 
@@ -10,13 +15,13 @@ Commands:
 
 ## Transpilation
 ```bash
-tpy-gen [OPTIONS] FILE
+kithon-gen [OPTIONS] FILE
 ```
 
 or
 
 ```bash
-tpy gen [OPTIONS] FILE
+kithon gen [OPTIONS] FILE
 ```
 ### Options:
 
@@ -26,9 +31,9 @@ tpy gen [OPTIONS] FILE
 
   -l, --lang Marking the entrance language (py, hy, coco)
 
-  --target Name of directory with config of target language 
+  --target Name of directory with config of target language
 
 ### Example
 ```bash
-tpy-gen --target=translators/js -t some_macros.tp -o index.js main.py
+kithon-gen --target js -t some_macros.tp -o index.js main.py
 ```
