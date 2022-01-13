@@ -29,7 +29,7 @@ kithon gen [OPTIONS] FILE
 
   -o, --out Output file, default: (stdout)
 
-  -l, --lang Marking the entrance language (py, hy, coco)
+  -l, --lang Marking the entrance language (py, hy, coco) if the name ends with 'x', pyxl will be used
 
   --target Name of directory with config of target language
 
