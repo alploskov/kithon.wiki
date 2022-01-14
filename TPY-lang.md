@@ -1,4 +1,4 @@
-**tpy-lang** is DSL based on yaml and jinja2 used to create syntax translation rules, macros.
+**tpy-lang** is DSL based on yaml and jinja2 or used to create syntax translation rules, macros. You can also write code in yaml + python and python will be automatically replaced with jinja2 code. 
 
 All template have this parameters:
  - node - is object of class [_node](https://github.com/alploskov/transPYler/blob/b26e320d97eb086394f25d0ee98c91f43f339289/transpyler/node.py#L6)
